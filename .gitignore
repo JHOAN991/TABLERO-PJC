@@ -1,0 +1,33 @@
+# Ignorar la carpeta .streamlit
+.streamlit/
+
+# Archivos y carpetas de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Archivos de entorno virtual
+venv/
+.env/
+.envrc
+
+# Archivos de configuración del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de log o temporales
+*.log
+*.tmp
+
+# Archivos de configuración de Jupyter (si los usas)
+.ipynb_checkpoints/
+
+# Archivos de compilación
+build/
+dist/
+*.egg-info/
+
+# Configuración de VS Code
+.vscode/
